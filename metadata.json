@@ -1,0 +1,6 @@
+{
+  "name": "Adwa 1896",
+  "description": "Real-time tactical highland war game recreating the 1896 Battle of Adwa between the Ethiopian Empire and the Kingdom of Italy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
